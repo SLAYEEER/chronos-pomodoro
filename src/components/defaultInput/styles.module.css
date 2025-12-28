@@ -1,0 +1,28 @@
+.input {
+    border: .2rem solid transparent;
+    border-bottom: .2rem solid var(--primary);
+    color: var(--text-default);
+    background-color: transparent;
+    text-align: center;
+    font-size: 1.8rem;
+    padding: .8rem;
+    border-radius: .8rem;
+    transition: all .1s ease-in-out;
+}
+
+.input::placeholder{
+    font-style: italic;
+    color: var(--gray-500);
+    font-size: 1.4rem;
+}
+
+.input:focus{
+    outline: none;
+    border-radius: 1rem;
+    border: .2rem solid var(--primary);
+}
+
+.input:disabled{
+    border-bottom: 0.2rem solid var(--disabled);
+    color: var(--text-muted);
+}

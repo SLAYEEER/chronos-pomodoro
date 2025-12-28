@@ -1,13 +1,15 @@
+import styles from './styles.module.css';
+
 type DefaultInputProps = {
     labelText: string,
     id: string;
 } & React.ComponentProps<'input'>;
 
-export function DefaultInput ( { id, type, labelText, ...rest }: DefaultInputProps ) {
+export function DefaultInput ( { id, type, labelText, ...props }: DefaultInputProps ) {
     return (
         <>
             <label htmlFor={id}>{labelText}</label>
-            <input id={id} type={type} {...rest} />
+            <input className={styles.input} id={id} type={type} {...props} />
         </>
     );
 }
